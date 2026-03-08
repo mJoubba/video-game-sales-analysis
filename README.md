@@ -65,5 +65,5 @@ video-game-sales-analysis
 │   └── analysis_queries.sql
 │
 └── results
-└── insights.md
+    └── insights.md
 ```
